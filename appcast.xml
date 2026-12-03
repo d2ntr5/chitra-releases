@@ -3,10 +3,10 @@
   <channel>
     <title>Chitra</title>
     <item>
-      <title>Chitra 0.2.32</title>
-      <pubDate>Sat, 28 Nov 2026 14:50:42 GMT</pubDate>
-      <sparkle:version>148</sparkle:version>
-      <sparkle:shortVersionString>0.2.32</sparkle:shortVersionString>
+      <title>Chitra 0.2.33</title>
+      <pubDate>Thu, 03 Dec 2026 13:31:57 GMT</pubDate>
+      <sparkle:version>154</sparkle:version>
+      <sparkle:shortVersionString>0.2.33</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section { margin-bottom: 12px; }
@@ -16,8 +16,15 @@ section.sparkle-installed-version > * { display: none; }
 section.sparkle-installed-version::after { content: "v" attr(data-version) " (지금 버전) 이전 내용은 보여 주지 않습니다."; color: #8E8E93; }
 section.sparkle-installed-version ~ section { display: none; }
 </style>
+<section data-sparkle-version="154" data-version="0.2.33">
+<h3>v0.2.33 <small>2026-12-03</small> <span class="install">설치할 버전</span></h3>
+<ul>
+<li>영상 창을 닫아도 목록 창이 열리지 않습니다. 목록 창이 열려 있지 않았으면 마지막 영상 창을 닫을 때 앱이 끝나고, 열려 있었으면 목록 창만 남습니다. 목록 창은 조작 막대 목록 단추 · L · ⌘0 · Dock 아이콘으로 엽니다.</li>
+<li>설정 › 정보의 저작권 표기를 「© 2026 d2ntr5」로 바꿨습니다.</li>
+</ul>
+</section>
 <section data-sparkle-version="148" data-version="0.2.32">
-<h3>v0.2.32 <small>2026-11-28</small> <span class="install">설치할 버전</span></h3>
+<h3>v0.2.32 <small>2026-11-28</small></h3>
 <ul>
 <li>목록 창의 위아래 두 칸을 탭으로 나눴습니다: 「시리즈」(지금 영상의 같은 작품 · 시즌 회차) | 「재생 목록」(넣은 영상). 한 번에 한 페이지만 보이고, 마지막에 본 탭을 기억합니다. 아래 단추(파일 추가 · 시리즈 자동 추가 · 모두 지우기)는 재생 목록 탭에만 있습니다. 영상을 넣으면 재생 목록 탭으로 바뀝니다.</li>
 <li>두 목록을 앱을 다시 켜도 기억합니다: 재생 목록의 순서 · 묶음 · 접힘(펼침), 시리즈 탭의 마지막 작품 회차. 본 위치는 전처럼 이어 보기로 기억합니다.</li>
@@ -285,7 +292,7 @@ section.sparkle-installed-version ~ section { display: none; }
 <li>시작 화면(폴더 · 이어 보기), 설정 창(일반 · 재생 · 번역 · 업데이트 · 정보), 머리 색 9가지 · 글씨 크기 4단계, 앱 안 업데이트.</li>
 </ul>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.32.zip" length="30269861" type="application/octet-stream" sparkle:edSignature="M0ibx+MbWbCUOm2ED3ma3el4kfYq+uLbM/xupQxG54jB5Tv3eSYHLLR1e/nBOcCG0329PYkVNv6h9bm8iIY8Dg=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.33.zip" length="30270094" type="application/octet-stream" sparkle:edSignature="D/rjwyzNotYy8An6CBMez4jUI+BbJr0fg+0mpGEdMBi144vhnntOASGAExwwwf/vMBY7KE7wTwF9KOUu783fBg=="/>
     </item>
   </channel>
 </rss>
