@@ -3,10 +3,10 @@
   <channel>
     <title>Chitra</title>
     <item>
-      <title>Chitra 0.2.36</title>
-      <pubDate>Sun, 06 Dec 2026 12:17:39 GMT</pubDate>
-      <sparkle:version>183</sparkle:version>
-      <sparkle:shortVersionString>0.2.36</sparkle:shortVersionString>
+      <title>Chitra 0.2.37</title>
+      <pubDate>Sun, 06 Dec 2026 13:10:25 GMT</pubDate>
+      <sparkle:version>188</sparkle:version>
+      <sparkle:shortVersionString>0.2.37</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section { margin-bottom: 12px; }
@@ -16,8 +16,14 @@ section.sparkle-installed-version > * { display: none; }
 section.sparkle-installed-version::after { content: "v" attr(data-version) " (지금 버전) 이전 내용은 보여 주지 않습니다."; color: #8E8E93; }
 section.sparkle-installed-version ~ section { display: none; }
 </style>
+<section data-sparkle-version="188" data-version="0.2.37">
+<h3>v0.2.37 <small>2026-12-06</small> <span class="install">설치할 버전</span></h3>
+<ul>
+<li>App Store판: 설정에 「폴더 접근」 탭을 새로 넣었습니다(파일 연결 다음). 「＋ 폴더 추가…」로 영상이 있는 폴더(NAS 공유 폴더 등)를 미리 넣어 두면, 그 안(하위 폴더 포함)의 영상을 열 때 「폴더 허용」 창을 띄우지 않고 같은 폴더의 다음 화 · 자막을 찾습니다. 폴더마다 「읽을 수 있음」 · 「연결 안 됨」을 보이고 「빼기」 · 「모두 잊기…」가 있습니다. 이미 허용한 폴더 안의 폴더는 넣지 않고, 위 폴더를 넣으면 그 안의 폴더는 하나로 합칩니다. 설정 › 일반에 있던 「허용한 폴더」는 이 탭으로 옮겼습니다. 직접 배포판은 바뀐 것이 없습니다(폴더를 묻지 않음).</li>
+</ul>
+</section>
 <section data-sparkle-version="183" data-version="0.2.36">
-<h3>v0.2.36 <small>2026-12-06</small> <span class="install">설치할 버전</span></h3>
+<h3>v0.2.36 <small>2026-12-06</small></h3>
 <ul>
 <li>파일 없이 앱을 켜면 목록 창 대신 빈 영상 창이 열립니다. 가운데 「영상을 여기에 끌어 놓으세요」와 「파일 열기…」 · 「목록」 단추가 있고, 끌어 놓거나 연 영상은 새 창 없이 이 창에서 재생합니다. 창이 없을 때 Dock 아이콘을 눌러도 빈 영상 창이 열립니다. 목록 창은 필요할 때 조작 막대 목록 단추 · L · ⌘0으로 엽니다.</li>
 </ul>
@@ -317,7 +323,7 @@ section.sparkle-installed-version ~ section { display: none; }
 <li>시작 화면(폴더 · 이어 보기), 설정 창(일반 · 재생 · 번역 · 업데이트 · 정보), 머리 색 9가지 · 글씨 크기 4단계, 앱 안 업데이트.</li>
 </ul>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.36.zip" length="30307940" type="application/octet-stream" sparkle:edSignature="PYsQzsfx5GYEsui65sw6d1tqmkLqJApYjBYYpNYVaGuv8sWyrN82X7cZRyx18VANyN19nzUd2FepbYV6+YVyDw=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.37.zip" length="30316468" type="application/octet-stream" sparkle:edSignature="wfubp+VTdCQk5OdS8A6MVofSmbyv4Rzd/S2rCn+M4YyURS8/QYhPlcmbPCkP26EXcty50F+HqmQR/IClBikMAA=="/>
     </item>
   </channel>
 </rss>
