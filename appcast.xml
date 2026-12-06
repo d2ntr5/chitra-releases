@@ -3,10 +3,10 @@
   <channel>
     <title>Chitra</title>
     <item>
-      <title>Chitra 0.2.37</title>
-      <pubDate>Sun, 06 Dec 2026 13:10:25 GMT</pubDate>
-      <sparkle:version>188</sparkle:version>
-      <sparkle:shortVersionString>0.2.37</sparkle:shortVersionString>
+      <title>Chitra 0.2.38</title>
+      <pubDate>Sun, 06 Dec 2026 13:52:36 GMT</pubDate>
+      <sparkle:version>197</sparkle:version>
+      <sparkle:shortVersionString>0.2.38</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section { margin-bottom: 12px; }
@@ -16,8 +16,17 @@ section.sparkle-installed-version > * { display: none; }
 section.sparkle-installed-version::after { content: "v" attr(data-version) " (지금 버전) 이전 내용은 보여 주지 않습니다."; color: #8E8E93; }
 section.sparkle-installed-version ~ section { display: none; }
 </style>
+<section data-sparkle-version="197" data-version="0.2.38">
+<h3>v0.2.38 <small>2026-12-06</small> <span class="install">설치할 버전</span></h3>
+<ul>
+<li>목록 창을 한 페이지로 줄였습니다. 「시리즈」 | 「재생 목록」 탭과 「＋ 시리즈 자동 추가」 단추를 없애고 넣은 영상(묶음 · 낱개)만 보입니다.</li>
+<li>설정 › 재생 › 목록 「영상을 열면 목록에 넣기」: 끔 · 그 시리즈(기본, 같은 폴더의 같은 작품 · 시즌 회차) · 같은 폴더 전체(하위 폴더의 다른 영상까지). 같은 화가 여럿이면 재생 중인 것과 같은 릴리즈 하나만 넣습니다.</li>
+<li>「목록에서 빼기」 · 「모두 지우기」로 뺀 영상은 기억해 자동으로 다시 넣지 않습니다(같은 화의 다른 릴리즈도). 전에는 「모두 지우기」 뒤 「시리즈 자동 추가」를 누르면 지운 영상이 다시 보였습니다. 다시 넣으려면 「＋ 파일 추가…」나 끌어 넣기로 넣습니다(고른 영상만 다시 들어오고, 함께 따라오는 같은 시리즈 회차 중 뺀 것은 넣지 않음). 이 기억은 설정 › 일반 › 저장된 값 초기화 › 이어 보기 기록으로 지웁니다.</li>
+<li>App Store판 설정 › 폴더 접근: 「모두 잊기…」 단추 이름을 「모두 빼기…」로 바꿨습니다(확인 창 「허용한 폴더를 모두 뺄까요?」). 하는 일은 같습니다.</li>
+</ul>
+</section>
 <section data-sparkle-version="188" data-version="0.2.37">
-<h3>v0.2.37 <small>2026-12-06</small> <span class="install">설치할 버전</span></h3>
+<h3>v0.2.37 <small>2026-12-06</small></h3>
 <ul>
 <li>App Store판: 설정에 「폴더 접근」 탭을 새로 넣었습니다(파일 연결 다음). 「＋ 폴더 추가…」로 영상이 있는 폴더(NAS 공유 폴더 등)를 미리 넣어 두면, 그 안(하위 폴더 포함)의 영상을 열 때 「폴더 허용」 창을 띄우지 않고 같은 폴더의 다음 화 · 자막을 찾습니다. 폴더마다 「읽을 수 있음」 · 「연결 안 됨」을 보이고 「빼기」 · 「모두 잊기…」가 있습니다. 이미 허용한 폴더 안의 폴더는 넣지 않고, 위 폴더를 넣으면 그 안의 폴더는 하나로 합칩니다. 설정 › 일반에 있던 「허용한 폴더」는 이 탭으로 옮겼습니다. 직접 배포판은 바뀐 것이 없습니다(폴더를 묻지 않음).</li>
 </ul>
@@ -323,7 +332,7 @@ section.sparkle-installed-version ~ section { display: none; }
 <li>시작 화면(폴더 · 이어 보기), 설정 창(일반 · 재생 · 번역 · 업데이트 · 정보), 머리 색 9가지 · 글씨 크기 4단계, 앱 안 업데이트.</li>
 </ul>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.37.zip" length="30316468" type="application/octet-stream" sparkle:edSignature="wfubp+VTdCQk5OdS8A6MVofSmbyv4Rzd/S2rCn+M4YyURS8/QYhPlcmbPCkP26EXcty50F+HqmQR/IClBikMAA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.38.zip" length="30305857" type="application/octet-stream" sparkle:edSignature="Ppe8LTSI+2mYlbhUB8h/BBYuZcUJilHRqWk3G9SBxjj/OFfL+TBVilOW+ezG8KWXfurf9713x4k+e/hDe3HpAg=="/>
     </item>
   </channel>
 </rss>
