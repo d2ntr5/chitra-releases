@@ -3,10 +3,10 @@
   <channel>
     <title>Chitra</title>
     <item>
-      <title>Chitra 0.2.40</title>
-      <pubDate>Wed, 09 Dec 2026 18:53:26 GMT</pubDate>
-      <sparkle:version>206</sparkle:version>
-      <sparkle:shortVersionString>0.2.40</sparkle:shortVersionString>
+      <title>Chitra 0.2.41</title>
+      <pubDate>Sat, 12 Dec 2026 09:50:54 GMT</pubDate>
+      <sparkle:version>210</sparkle:version>
+      <sparkle:shortVersionString>0.2.41</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section { margin-bottom: 12px; }
@@ -16,8 +16,14 @@ section.sparkle-installed-version > * { display: none; }
 section.sparkle-installed-version::after { content: "v" attr(data-version) " (지금 버전) 이전 내용은 보여 주지 않습니다."; color: #8E8E93; }
 section.sparkle-installed-version ~ section { display: none; }
 </style>
+<section data-sparkle-version="210" data-version="0.2.41">
+<h3>v0.2.41 <small>2026-12-12</small> <span class="install">설치할 버전</span></h3>
+<ul>
+<li>목록 시리즈 묶기: 파일 이름이 「S01E02 - 에피소드 제목」처럼 S01E… 로 시작하면, 뒤 제목이 화마다 달라도 같은 폴더 · 같은 시즌의 회차를 한 시리즈로 묶습니다. 묶음 이름은 폴더 이름(폴더가 「Season 1」 · 「S01」 · 「시즌 1」이면 그 위 폴더 이름). 이전 · 다음 화 · 다음 회차 카드 · 「그 시리즈」 목록 넣기도 같이 따릅니다. 앞에 작품 이름이 있는 파일(「작품.S01E02…」)은 예전처럼 작품 이름으로 묶습니다.</li>
+</ul>
+</section>
 <section data-sparkle-version="206" data-version="0.2.40">
-<h3>v0.2.40 <small>2026-12-10</small> <span class="install">설치할 버전</span></h3>
+<h3>v0.2.40 <small>2026-12-10</small></h3>
 <ul>
 <li>NAS 두 번 마운트 고침: Chitra를 켜거나 영상을 열 때 이미 붙어 있는 NAS 공유 폴더가 다른 주소(예: 랜 포트가 둘인 NAS의 두 번째 IP)로 「video-1」 · 「temp-1」처럼 한 번 더 마운트되던 문제. Chitra는 이제 NAS를 스스로 마운트하지 않습니다.</li>
 <li>App Store판: 허용한 폴더 · 목록 영상의 북마크를 풀 때 마운트 · 로그인 창 없이 풉니다. NAS가 아직 붙지 않았으면 기다렸다가, 볼륨이 붙으면(Setu 등) 그때 다시 풉니다.</li>
@@ -347,7 +353,7 @@ section.sparkle-installed-version ~ section { display: none; }
 <li>시작 화면(폴더 · 이어 보기), 설정 창(일반 · 재생 · 번역 · 업데이트 · 정보), 머리 색 9가지 · 글씨 크기 4단계, 앱 안 업데이트.</li>
 </ul>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.40.zip" length="30311872" type="application/octet-stream" sparkle:edSignature="MRRrKrVr5etcia8LVGXAb4k35dGJiMNLWtom2nBbevjFIT1jxiGbpkmJV+Sluxh7TCAG7LIUEKP9o00MKoMhBQ=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.41.zip" length="30312421" type="application/octet-stream" sparkle:edSignature="I83JB4oYkrVqmJ0pUCS/aGrBTdkbiyUXL/BooFrKhYBgaNxDV3Mflr0cIqaxchkF39ckekaLNLkJKMfF83zABA=="/>
     </item>
   </channel>
 </rss>
