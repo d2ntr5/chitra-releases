@@ -3,10 +3,10 @@
   <channel>
     <title>Chitra</title>
     <item>
-      <title>Chitra 0.2.42</title>
-      <pubDate>Sat, 12 Dec 2026 10:32:51 GMT</pubDate>
-      <sparkle:version>218</sparkle:version>
-      <sparkle:shortVersionString>0.2.42</sparkle:shortVersionString>
+      <title>Chitra 0.2.43</title>
+      <pubDate>Sun, 13 Dec 2026 14:33:38 GMT</pubDate>
+      <sparkle:version>224</sparkle:version>
+      <sparkle:shortVersionString>0.2.43</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section { margin-bottom: 12px; }
@@ -16,8 +16,15 @@ section.sparkle-installed-version > * { display: none; }
 section.sparkle-installed-version::after { content: "v" attr(data-version) " (지금 버전) 이전 내용은 보여 주지 않습니다."; color: #8E8E93; }
 section.sparkle-installed-version ~ section { display: none; }
 </style>
+<section data-sparkle-version="224" data-version="0.2.43">
+<h3>v0.2.43 <small>2026-12-13</small> <span class="install">설치할 버전</span></h3>
+<ul>
+<li>설정에 「자막」 탭을 새로 넣었습니다. 자막 크기(50~200%), 위치(아래 · 위, 가장자리에서 거리, 조작 막대가 보이면 막대 위로), 효과(테두리 두께 · 배경 상자 · 그림자), 글꼴 · 굵게 · 글씨 색 · 테두리 색을 바꾸고 미리보기로 바로 봅니다. 바꾼 값은 열린 영상에도 바로 적용됩니다. 기본값은 지금까지의 자막 모양과 같습니다.</li>
+<li>예전 「자막 크기」(작게 · 보통 · 크게)는 80 · 100 · 130%로 옮깁니다. 「자막 종류를 쉬운 말로」 · 「소리가 한국어일 때」는 「재생」 탭에서 「자막」 탭으로 옮겼습니다.</li>
+</ul>
+</section>
 <section data-sparkle-version="218" data-version="0.2.42">
-<h3>v0.2.42 <small>2026-12-12</small> <span class="install">설치할 버전</span></h3>
+<h3>v0.2.42 <small>2026-12-12</small></h3>
 <ul>
 <li>목록: 시리즈 파일 하나를 넣으면(「＋ 파일 추가…」 · 끌어 넣기) 전에 지운 적이 있어도 그 시리즈 회차가 모두 들어갑니다. 목록에 이미 있는 화는 다른 릴리즈 · 확장자여도 다시 넣지 않습니다. 전에는 지운 회차가 따라 들어오지 않아 고른 파일 하나만 들어가거나, 같은 화가 두 번 들어갈 수 있었습니다.</li>
 <li>「모두 지우기」는 목록만 비웁니다. 다시 켜도 비어 있습니다. 지운 영상을 따로 기억하던 값은 지웁니다.</li>
@@ -360,7 +367,7 @@ section.sparkle-installed-version ~ section { display: none; }
 <li>시작 화면(폴더 · 이어 보기), 설정 창(일반 · 재생 · 번역 · 업데이트 · 정보), 머리 색 9가지 · 글씨 크기 4단계, 앱 안 업데이트.</li>
 </ul>
 </section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.42.zip" length="30311562" type="application/octet-stream" sparkle:edSignature="RBfo7188v3n+lN/GPXD/UdeEBiiA4010cS3ZHKiN2otvs/4UAtsOV8OdgTC4DGrAWfDZh5UgTjLJJeGGdy/yDw=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/chitra-releases/main/releases/Chitra-0.2.43.zip" length="30355689" type="application/octet-stream" sparkle:edSignature="6Uq/y9rINhShd7HYHqGZ8pSD8P44IsYE3/PaHxSvEPJSnSyNPl6FTU48olrSLkKLcaEA+3RHfZ1ro+DkI9MTCQ=="/>
     </item>
   </channel>
 </rss>
